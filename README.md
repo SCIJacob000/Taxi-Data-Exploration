@@ -131,6 +131,25 @@ These are **illustrative themes** for the default one-month slice; exact numbers
 - **Cash tips** are under-recorded in `tip_amount`; card vs cash tip comparisons are biased.  
 - **Zone and fare** statistics can be sensitive to **outliers** and **thin** cell sizes; the ETL removes extreme errors but analyst judgment still matters.
 
+## Publishing to GitHub
+
+This repo ships without `data/` Parquet/SQLite (those stay local or are rebuilt).
+
+1. On [GitHub](https://github.com/new), create a **new repository** (empty, no README if you already have one here).
+2. From this project folder:
+
+   ```bash
+   git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+   git push -u origin main
+   ```
+
+   Use SSH instead if you prefer: `git@github.com:YOUR_USERNAME/YOUR_REPO_NAME.git`.
+
+3. Optionally install the [GitHub CLI](https://cli.github.com/) and run **`gh repo create`** from this directory instead of steps 1–2.
+
+Set your commit identity once if Git warned about automatic name/email:  
+`git config --global user.name "Your Name"` and `git config --global user.email "you@example.com"`.
+
 ## License / attribution
 
 Trip data: **NYC Taxi & Limousine Commission**. This repository is for educational use.
