@@ -1,0 +1,12 @@
+# Python 3.11+
+pandas>=2.0.0
+pyarrow>=14.0.0
+jupyter>=1.0.0
+ipykernel>=6.29.0
+nest-asyncio>=1.6.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+requests>=2.31.0
+
+# dev / tests
+pytest>=7.0.0
